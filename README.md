@@ -1,4 +1,4 @@
-# cam-capture-v3
+# cam-capture-v3.2
 
 Secure YouTube Player with optional reCAPTCHA and webcam capture.  
 Automatically starts a **Cloudflare Tunnel** for public access. Works on **Termux (Android), Linux, and Windows**.
